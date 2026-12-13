@@ -1,0 +1,60 @@
+export const tokens = {
+  colors: {
+    light: {
+      bg: "#F8FAFC",
+      surface: "#FFFFFF",
+      surfaceMuted: "#F1F5F9",
+      textPrimary: "#0F172A",
+      textSecondary: "#475569",
+      textMuted: "#64748B",
+      primary: "#0F766E",
+      primaryHover: "#115E59",
+      accent: "#0D9488",
+      warning: "#D97706",
+      danger: "#DC2626",
+      border: "rgba(15, 23, 42, 0.06)",
+    },
+    dark: {
+      bg: "#0B1120",
+      surface: "#111827",
+      surfaceMuted: "#1E293B",
+      textPrimary: "#F8FAFC",
+      textSecondary: "#CBD5E1",
+      textMuted: "#94A3B8",
+      primary: "#14B8A6",
+      primaryHover: "#2DD4BF",
+      accent: "#2DD4BF",
+      warning: "#F59E0B",
+      danger: "#F87171",
+      border: "rgba(248, 250, 252, 0.08)",
+    },
+  },
+  typography: {
+    fontFamily: '"Inter", system-ui, -apple-system, sans-serif',
+    scale: {
+      h1: "28px",
+      h2: "20px",
+      body: "16px",
+      secondary: "14px",
+      caption: "12px",
+    },
+  },
+  spacing: {
+    unit: 8,
+    cardPaddingCompact: "16px",
+    cardPaddingDefault: "24px",
+  },
+  radii: {
+    card: "16px",
+    control: "12px",
+    pill: "9999px",
+  },
+  shadows: {
+    card: "0 1px 3px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.04)",
+  },
+  motion: {
+    fast: "150ms",
+    base: "200ms",
+    slow: "250ms",
+  },
+};

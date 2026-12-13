@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --qless-bg: #f8fafc;
+  --qless-surface: #ffffff;
+  --qless-text: #0f172a;
+  --qless-muted: #64748b;
+  --qless-primary: #0f766e;
+  --qless-accent: #0d9488;
+}
+
+.dark {
+  --qless-bg: #0b1120;
+  --qless-surface: #111827;
+  --qless-text: #f8fafc;
+  --qless-muted: #94a3b8;
+  --qless-primary: #14b8a6;
+  --qless-accent: #2dd4bf;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    background-color: var(--qless-bg);
+    color: var(--qless-text);
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--qless-accent);
+    outline-offset: 2px;
+  }
+}
